@@ -33,6 +33,12 @@ export default function RootLayout({
           <br />
 
           <Link href="/daynamic_product">Daynamic Product</Link>
+
+          <br />
+
+          <Link href="/test">Test</Link>
+          <br/>
+          <Link href="/counter">CounterPage</Link>
         </nav>
 
         {children}
